@@ -13,6 +13,6 @@ require (
 	github.com/spf13/afero v1.1.2
 	github.com/spf13/cobra v1.1.1
 	go.mongodb.org/mongo-driver v1.4.3 // indirect
-	golang.org/x/sys v0.0.0-20201110211018-35f3e6cf4a65 // indirect
+	golang.org/x/sys v0.0.0-20220412211240-33da011f77ad // indirect
 	gopkg.in/yaml.v2 v2.3.0
 )
